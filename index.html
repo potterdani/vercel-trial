@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Habityield - Build Your System for Peak Performance</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --color-bg-light: #F5F5F5;
+            --color-bg-dark: #1A1A1A;
+            --color-text-dark: #1A1A1A;
+            --color-text-light: #F5F5F5;
+            --color-accent: #5D6A5E;
+            --color-grad-1: #C6BBD1;
+            --color-grad-2: #CBCBD7;
+            --color-grad-3: #D5BDCB;
+            --font-heading: 'Montserrat', sans-serif;
+            --font-body: 'Lora', serif;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: var(--font-body);
+            background-color: var(--color-bg-light);
+            color: var(--color-text-dark);
+            line-height: 1.7;
+            overflow-x: hidden;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            font-family: var(--font-heading);
+            line-height: 1.2;
+            font-weight: 700;
+        }
+        .font-heading {
+            font-family: var(--font-heading);
+        }
+        .font-body {
+            font-family: var(--font-body);
+        }
+        @keyframes moving-gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .cta-button {
+            background: linear-gradient(135deg, var(--color-grad-1), var(--color-grad-2), var(--color-grad-3), var(--color-grad-1));
+            background-size: 300% 300%;
+            animation: moving-gradient 5s ease infinite;
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 25px -5px rgba(0, 0, 0, 0.2), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+        }
+        .gradient-text {
+            background-image: linear-gradient(to right, var(--color-grad-1), var(--color-grad-2), var(--color-grad-3));
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .gradient-border-animated {
+            padding: 4px; /* Reduced border thickness */
+            background: linear-gradient(135deg, var(--color-grad-1), var(--color-grad-2), var(--color-grad-3), var(--color-grad-1));
+            background-size: 300% 300%;
+            animation: moving-gradient 5s ease infinite;
+            border-radius: 1.25rem;
+            overflow: hidden;
+            box-shadow: 0 10px 20px -5px rgba(0,0,0,0.1);
+        }
+        details summary {
+            list-style: none;
+        }
+        details summary::-webkit-details-marker {
+            display: none;
+        }
+        .hero-background-gradient {
+            background-color: #F5F5F5; /* fallback */
+            background-image: linear-gradient(180deg, #E1DDE5 0%, #E9E9EB 100%);
+        }
+    </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body class="antialiased">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
